@@ -29,5 +29,5 @@ streamlit run dashboard.py
 ```
 
 ## Deployment
-Deployed on Streamlit Community Cloud:
+Deployed on Streamlit Community Cloud: [View App](https://your-app-name.streamlit.app)
 `https://your-app-name.streamlit.app`
